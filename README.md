@@ -1,4 +1,5 @@
-# Test_Automation_BizTraQ
+# Test_Automation_BizTraQ_mccflow
 1. login
-2. Add_new_module
-3. Add_new_record
+2. referral_creation
+3. Active_case creation
+4. Delete the record
